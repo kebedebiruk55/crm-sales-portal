@@ -37,11 +37,11 @@
                     ref="filterDrawer"
                 >
                     <x-slot:toggle>
-                        <div class="relative flex cursor-pointer items-center rounded-md bg-sky-100 px-4 py-[9px] font-semibold text-sky-600 dark:bg-brandColor dark:text-white">
+                        <div class="relative flex cursor-pointer items-center rounded-md bg-red-50 px-4 py-[9px] font-semibold text-brandColor dark:bg-brandColor dark:text-white">
                             @lang('admin::app.components.datagrid.toolbar.filter.title')
 
                             <span
-                                class="absolute right-2 top-2 h-1.5 w-1.5 rounded-full bg-sky-600 dark:bg-white"
+                                class="absolute right-2 top-2 h-1.5 w-1.5 rounded-full bg-brandColor dark:bg-white"
                                 v-if="hasAnyAppliedColumn()"
                             >
                             </span>
@@ -595,7 +595,7 @@
                                                             @click="removeAppliedColumnAllValues(column.index)"
                                                         >
                                                             <p
-                                                                class="cursor-pointer text-xs font-medium leading-6 text-blue-600"
+                                                                class="cursor-pointer text-xs font-medium leading-6 text-brandColor"
                                                                 v-if="hasAnyAppliedColumnValues(column.index)"
                                                             >
                                                                 @lang('admin::app.components.datagrid.filters.custom-filters.clear-all')
