@@ -283,7 +283,7 @@ return [
             'installation-title'       => 'به نصب خوش آمدید',
             'installation-wizard'      => 'زبان جادوگر نصب',
             'title'                    => 'نصب‌کننده کرایین',
-            'kebedebiruk55'                   => 'وبکول',
+            'webkul'                   => 'وبکول',
         ],
     ],
 ];
