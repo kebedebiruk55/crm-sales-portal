@@ -283,7 +283,7 @@ return [
             'installation-title'       => 'Welcome to Installation',
             'installation-wizard'      => 'Installation Wizard language',
             'title'                    => 'Krayin Installer',
-            'kebedebiruk55'                   => 'kebedebiruk55',
+            'webkul'                   => 'Webkul',
         ],
     ],
 ];
