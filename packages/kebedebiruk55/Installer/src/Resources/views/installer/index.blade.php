@@ -266,10 +266,10 @@
 
                             <a
                                 class="bg-white text-brandColor underline"
-                                href="https://kebedebiruk55.com/"
+                                href="https://webkul.com/"
                                 target="_blank"
                             >
-                                @lang('installer::app.installer.index.kebedebiruk55')
+                                @lang('installer::app.installer.index.webkul')
                             </a>
                         </p>
                     </div>
