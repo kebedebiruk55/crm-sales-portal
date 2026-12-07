@@ -76,7 +76,7 @@
                     v-if="importResource.state == 'validating'"
                 >
                     <p class="flex items-center gap-2">
-                        <i class="icon-info rounded-full bg-blue-200 text-2xl text-blue-600 dark:!text-blue-600"></i>
+                        <i class="icon-info rounded-full bg-blue-200 text-2xl text-brandColor dark:!text-brandColor"></i>
 
                         @lang('admin::app.settings.data-transfer.imports.import.validating-info')
 
