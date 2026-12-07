@@ -212,7 +212,7 @@ return [
             'installation-title'       => 'Bem-vindo à Instalação',
             'installation-wizard'      => 'Assistente de Instalação - Idioma',
             'title'                    => 'Instalador do Krayin',
-            'kebedebiruk55'                   => 'kebedebiruk55',
+            'webkul'                   => 'Webkul',
         ],
     ],
 ];
