@@ -283,7 +283,7 @@ return [
             'installation-title'       => 'مرحبًا بك في التثبيت',
             'installation-wizard'      => 'لغة معالج التثبيت',
             'title'                    => 'مثبت Krayin',
-            'kebedebiruk55'                   => 'kebedebiruk55',
+            'webkul'                   => 'Webkul',
         ],
     ],
 ];
