@@ -275,7 +275,7 @@ return [
 
             'back'                     => 'Geri',
             'krayin'                   => 'Krayin',
-            'krayin-info'              => 'kebedebiruk55 tarafından geliştirilen bir Topluluk Projesi',
+            'krayin-info'              => 'Webkul tarafından geliştirilen bir Topluluk Projesi',
             'krayin-logo'              => 'Krayin Logosu',
             'continue'                 => 'Devam Et',
             'installation-description' => 'Krayin kurulumu genellikle birkaç adım içerir. İşte Krayin\'nun kurulum sürecine genel bir bakış',
@@ -283,7 +283,7 @@ return [
             'installation-title'       => 'Kurulum\'a Hoş Geldiniz',
             'installation-wizard'      => 'Kurulum Sihirbazı dili',
             'title'                    => 'Krayin Kurulum Sihirbazı',
-            'kebedebiruk55'                   => 'kebedebiruk55',
+            'webkul'                   => 'Webkul',
         ],
     ],
 ];
