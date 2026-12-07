@@ -330,7 +330,7 @@ return [
         ],
         'layouts' => [
             'powered-by' => [
-                'description' => 'Powered by :krayin, an open-source project by :kebedebiruk55.',
+                'description' => 'Powered by :krayin, an open-source project by :webkul.',
             ],
             'header' => [
                 'mega-search' => [
