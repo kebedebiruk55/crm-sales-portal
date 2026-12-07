@@ -114,13 +114,13 @@ export default {
         defineRule("", () => true);
 
         // @TODO handle this
-        // @suraj-kebedebiruk55
+        // @suraj-webkul
         defineRule("date_format", (value) => {
             return true;
         });
 
         // @TODO handle this
-        // @suraj-kebedebiruk55
+        // @suraj-webkul
         defineRule("after", (value) => {
             return true;
         });
