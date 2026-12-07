@@ -62,7 +62,7 @@ return [
     'providers' => [
         'users' => [
             'driver' => 'eloquent',
-            'model'  => Webkul\User\Models\User::class,
+            'model'  => kebedebiruk55\User\Models\User::class,
         ],
     ],
 
