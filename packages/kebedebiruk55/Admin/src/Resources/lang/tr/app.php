@@ -330,7 +330,7 @@ return [
         ],
         'layouts' => [
             'powered-by' => [
-                'description' => ':kebedebiruk55 tarafından geliştirilen açık kaynaklı bir proje olan :krayin tarafından desteklenmektedir.',
+                'description' => ':webkul tarafından geliştirilen açık kaynaklı bir proje olan :krayin tarafından desteklenmektedir.',
             ],
             'header' => [
                 'mega-search' => [
