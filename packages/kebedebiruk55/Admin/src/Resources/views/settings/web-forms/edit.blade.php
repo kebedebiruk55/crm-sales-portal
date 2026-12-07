@@ -562,7 +562,7 @@
 
                             <span
                                 id="publicUrlBtn"
-                                class="cursor-pointer text-xs font-normal text-brandColor hover:text-sky-600 hover:underline"
+                                class="cursor-pointer text-xs font-normal text-brandColor hover:text-brandColor hover:underline"
                                 @click="copyToClipboard('#publicUrl','#publicUrlBtn')"
                             >
                                 @lang('admin::app.settings.webforms.edit.copy')
@@ -584,7 +584,7 @@
 
                             <span
                                 id="coeSnippt"
-                                class="cursor-pointer text-xs font-normal text-brandColor hover:text-sky-600 hover:underline"
+                                class="cursor-pointer text-xs font-normal text-brandColor hover:text-brandColor hover:underline"
                                 @click="copyToClipboard('#codeSnippet','#coeSnippt')"
                             >
                                 @lang('admin::app.settings.webforms.edit.copy')
