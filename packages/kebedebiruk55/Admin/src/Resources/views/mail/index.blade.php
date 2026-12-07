@@ -224,7 +224,7 @@
                                     <div class="relative flex items-center">
                                         <!-- Dot Indicator -->
                                         <span
-                                            class="absolute right-8 h-1.5 w-1.5 rounded-full bg-sky-600 dark:bg-white"
+                                            class="absolute right-8 h-1.5 w-1.5 rounded-full bg-brandColor dark:bg-white"
                                             v-if="! record.is_read"
                                         ></span>
 
@@ -328,7 +328,7 @@
 
                                     <!-- Dot Indicator -->
                                     <span
-                                        class="h-1.5 w-1.5 rounded-full bg-sky-600 dark:bg-white"
+                                        class="h-1.5 w-1.5 rounded-full bg-brandColor dark:bg-white"
                                         v-if="! record.is_read"
                                     ></span>
                                 </div>
